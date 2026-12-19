@@ -1,0 +1,76 @@
+# Выкладка: после каждого push в main собирает сайт и публикует его на GitHub Pages (q-runners.ai).
+# Попутно сохраняет пересобранный маркетплейс и таблицу README и кладёт копию сайта
+# в ветку site, откуда её забирает зеркало на своём сервере (deploy/vps/mirror.sh).
+name: Выкладка
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # нужна вся история: номер скилла = порядок его первого коммита
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Проверка и сборка
+        run: npm run build
+
+      - name: Сохранить маркетплейс и таблицу README
+        run: |
+          if git diff --quiet -- .claude-plugin/marketplace.json README.md; then
+            echo "Каталог не изменился"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .claude-plugin/marketplace.json README.md
+          git commit -q -m "Каталог: пересборка после ${GITHUB_SHA::7}"
+          git pull -q --rebase origin main && git push -q origin HEAD:main \
+            || echo "::warning::Не удалось сохранить обновлённый каталог, он пересоберётся при следующем push"
+
+      - name: Копия сайта в ветку site
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Сайт из ${GITHUB_SHA::7}"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site
+          rm -rf .git
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

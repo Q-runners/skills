@@ -1,0 +1,39 @@
+{
+  "name": "q-runners",
+  "owner": {
+    "name": "Q-Runners"
+  },
+  "metadata": {
+    "description": "An open bank of skills for AI agents. https://q-runners.ai"
+  },
+  "plugins": [
+    {
+      "name": "q-runners-all",
+      "description": "Every Q-Runners skill in one plugin (1 total)",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/q-runners-contribute"
+      ]
+    },
+    {
+      "name": "q-runners-contribute",
+      "description": "Агент сам оформляет скилл по правилам банка, проверяет его и отправляет на GitHub. Через пару минут он появляется на q-runners.ai.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/q-runners-contribute"
+      ],
+      "author": {
+        "name": "Q-Runners"
+      },
+      "category": "hub",
+      "keywords": [
+        "github",
+        "contribute",
+        "skills"
+      ],
+      "homepage": "https://q-runners.ai/skill/q-runners-contribute/"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+name: Попросить скилл
+description: Опишите задачу, для которой нужен скилл. Может, он уже есть у кого-то из комьюнити.
+title: "Нужен скилл: "
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Какую задачу должен решать скилл
+      description: Что вы делаете руками сейчас и что хотите отдать агенту.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Пример
+      description: Как бы вы попросили агента и что ожидаете получить.
+  - type: input
+    id: tools
+    attributes:
+      label: Где работаете
+      description: Claude Code, claude.ai, другой агент, какие сервисы нужно подключить.

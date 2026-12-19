@@ -1,0 +1,25 @@
+{
+  "name": "Q-Runners",
+  "repo": "q-runners/skills",
+  "branch": "main",
+  "domain": "q-runners.ai",
+  "marketplace": "q-runners",
+  "bundle": "q-runners-all",
+  "owner": "Q-Runners",
+  "tagline": {
+    "ru": "Открытый банк скиллов для AI-агентов",
+    "en": "An open bank of skills for AI agents"
+  },
+  "categories": [
+    { "id": "marketing", "ru": "Маркетинг", "en": "Marketing" },
+    { "id": "content", "ru": "Контент", "en": "Content" },
+    { "id": "seo", "ru": "SEO", "en": "SEO" },
+    { "id": "sales", "ru": "Продажи", "en": "Sales" },
+    { "id": "design", "ru": "Дизайн", "en": "Design" },
+    { "id": "dev", "ru": "Разработка", "en": "Development" },
+    { "id": "automation", "ru": "Боты и автоматизация", "en": "Bots and automation" },
+    { "id": "research", "ru": "Ресёрч и аналитика", "en": "Research and analytics" },
+    { "id": "ops", "ru": "Команда и операционка", "en": "Team and ops" },
+    { "id": "hub", "ru": "Про сам банк", "en": "About the hub" }
+  ]
+}
