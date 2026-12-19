@@ -30,8 +30,9 @@
 
 ## Добавить свой скилл
 
-Три способа, подробно в [CONTRIBUTING.md](CONTRIBUTING.md):
+Подробно в [CONTRIBUTING.md](CONTRIBUTING.md):
 
+- **Без кода**: заполните форму на https://q-runners.ai/add/ и подтвердите файл на GitHub.
 - **Вы в команде Q-Runners**: `npm run new -- my-skill`, `npm run check`, `git push`.
 - **Вы из комьюнити**: форк, папка в `skills/`, pull request.
 - **Поручите агенту**: поставьте `q-runners-contribute@q-runners` и скажите «добавь этот скилл в банк Q-Runners».

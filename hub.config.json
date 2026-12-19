@@ -11,15 +11,15 @@
     "en": "An open bank of skills for AI agents"
   },
   "categories": [
-    { "id": "marketing", "ru": "Маркетинг", "en": "Marketing" },
-    { "id": "content", "ru": "Контент", "en": "Content" },
-    { "id": "seo", "ru": "SEO", "en": "SEO" },
-    { "id": "sales", "ru": "Продажи", "en": "Sales" },
-    { "id": "design", "ru": "Дизайн", "en": "Design" },
-    { "id": "dev", "ru": "Разработка", "en": "Development" },
-    { "id": "automation", "ru": "Боты и автоматизация", "en": "Bots and automation" },
-    { "id": "research", "ru": "Ресёрч и аналитика", "en": "Research and analytics" },
-    { "id": "ops", "ru": "Команда и операционка", "en": "Team and ops" },
-    { "id": "hub", "ru": "Про сам банк", "en": "About the hub" }
+    { "id": "marketing", "ru": "Маркетинг", "en": "Marketing", "color": "#FF2F45" },
+    { "id": "content", "ru": "Контент", "en": "Content", "color": "#FFC21A" },
+    { "id": "seo", "ru": "SEO", "en": "SEO", "color": "#16C172" },
+    { "id": "sales", "ru": "Продажи", "en": "Sales", "color": "#FF5BA3" },
+    { "id": "design", "ru": "Дизайн", "en": "Design", "color": "#B07BFF" },
+    { "id": "dev", "ru": "Разработка", "en": "Development", "color": "#1FD0EA" },
+    { "id": "automation", "ru": "Боты и автоматизация", "en": "Bots and automation", "color": "#B6EB2F" },
+    { "id": "research", "ru": "Ресёрч и аналитика", "en": "Research and analytics", "color": "#FFD9E8" },
+    { "id": "ops", "ru": "Команда и операционка", "en": "Team and ops", "color": "#8FE3C1" },
+    { "id": "hub", "ru": "Про сам банк", "en": "About the hub", "color": "#FF7A1A" }
   ]
 }

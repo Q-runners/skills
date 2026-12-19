@@ -31,7 +31,7 @@
 | `hub.config.json` | имя, домен, репозиторий, список категорий |
 | `scripts/lib.mjs` | чтение скиллов и все проверки |
 | `scripts/build.mjs` | сборка сайта, маркетплейса и архивов |
-| `site/` | стили и скрипт сайта |
+| `site/` | дизайн сайта: `style.css`, `track.js` (бегуны), `add.js` (форма), `app.js` (поиск, язык) |
 | `templates/skill/` | шаблон нового скилла |
 | `.github/workflows/` | проверка pull request и выкладка на GitHub Pages |
 | `deploy/vps/` | зеркало банка на своём сервере |

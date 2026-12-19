@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="3" y="7" width="58" height="50" rx="5" fill="#f5f5f2"/>
-  <path d="M8 7h48a5 5 0 0 1 5 5v8H3v-8a5 5 0 0 1 5-5z" fill="#2340ff"/>
-  <circle cx="10" cy="13" r="2.4" fill="#2f3235"/>
-  <circle cx="54" cy="13" r="2.4" fill="#2f3235"/>
-  <text x="32" y="51" font-family="'Arial Narrow', Arial, sans-serif" font-weight="900" font-size="31" text-anchor="middle" fill="#000">Q</text>
+  <rect width="64" height="64" rx="10" fill="#2340ff"/>
+  <path d="M-2 43h22a23 23 0 0 0 23-23V-2H-2z" fill="#c3f5b4"/>
+  <g fill="none" stroke="#fff" stroke-width="2.6">
+    <path d="M-2 43h22a23 23 0 0 0 23-23V-2"/>
+    <path d="M-2 53h22a33 33 0 0 0 33-33V-2"/>
+  </g>
+  <text x="19" y="33" font-family="'Arial Narrow', Arial, sans-serif" font-weight="900" font-style="italic" font-size="36" text-anchor="middle" fill="#2340ff">Q</text>
 </svg>

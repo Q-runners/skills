@@ -121,7 +121,7 @@ const ALLOWED_TOP = new Set(['name', 'description', 'license', 'allowed-tools', 
 const CLAUDE_CODE_TOP = new Set(['model', 'disable-model-invocation', 'user-invocable', 'argument-hint', 'context', 'agent', 'hooks', 'version']);
 const MAX_SKILL_BYTES = 10 * 1024 * 1024;
 
-const SECRET_PATTERNS = [
+export const SECRET_PATTERNS = [
   ['ключ Anthropic', /sk-ant-[A-Za-z0-9_-]{20,}/],
   ['ключ OpenAI', /\bsk-(?:proj-)?[A-Za-z0-9_-]{32,}/],
   ['токен GitHub', /\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}/],

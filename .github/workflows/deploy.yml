@@ -29,8 +29,10 @@ jobs:
 
       - run: npm ci
 
-      - name: Проверка и сборка
-        run: npm run build
+      # Скиллы с ошибками пропускаем, чтобы чужая опечатка не останавливала выкладку.
+      # О самих ошибках сообщит задача check ниже: она станет красной, автору придёт письмо.
+      - name: Сборка сайта
+        run: npm run build -- --skip-invalid
 
       - name: Сохранить маркетплейс и таблицу README
         run: |
@@ -61,6 +63,20 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: dist
+
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Проверка скиллов
+        run: npm run check
 
   deploy:
     needs: build

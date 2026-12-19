@@ -28,6 +28,9 @@
     document.querySelectorAll('[data-ph-ru]').forEach((el) => {
       el.placeholder = el.dataset[next === 'en' ? 'phEn' : 'phRu'];
     });
+    document.querySelectorAll('option[data-ru]').forEach((el) => {
+      el.textContent = el.dataset[next];
+    });
     listeners.forEach((fn) => fn());
   }
   document.querySelectorAll('[data-lang-toggle]').forEach((btn) => {
@@ -62,6 +65,7 @@
     if (!ok) { say(STR[lang()].copyFailed); return; }
     btn.dataset.state = 'copied';
     say(STR[lang()].copied);
+    document.dispatchEvent(new CustomEvent('qr:copied'));
     clearTimeout(btn._timer);
     btn._timer = setTimeout(() => { delete btn.dataset.state; }, 1800);
   });
@@ -69,7 +73,8 @@
   // ---------- каталог ----------
   const list = document.querySelector('[data-catalog]');
   if (list) {
-    const items = [...list.querySelectorAll('.bib-item')];
+    const items = [...list.querySelectorAll('.bib-item:not([data-free])')];
+    const free = [...list.querySelectorAll('[data-free]')]; // свободные номера видны, только когда нет фильтра
     const input = document.querySelector('[data-search]');
     const chips = [...document.querySelectorAll('[data-filter]')];
     const empty = document.querySelector('[data-empty]');
@@ -90,6 +95,7 @@
       chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.filter === category)));
       if (empty) empty.hidden = shown !== 0;
       const filtering = Boolean(category || words.length);
+      free.forEach((item) => { item.hidden = filtering; });
       if (count) count.textContent = filtering ? STR[lang()].found(shown, items.length) : '';
 
       const next = new URLSearchParams();
