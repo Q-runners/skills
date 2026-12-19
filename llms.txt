@@ -1,0 +1,11 @@
+# Q-Runners Skill Hub
+
+> An open bank of skills for AI agents. Open-source skills, plugins and connectors for Claude Code, claude.ai and other agents, maintained by the Q-Runners team and community.
+
+Add to Claude Code: `/plugin marketplace add q-runners/skills`, then `/plugin install <skill-name>@q-runners`.
+Machine-readable catalog: https://q-runners.ai/catalog.json
+Source: https://github.com/q-runners/skills
+
+## Skills
+
+- [Добавить скилл в банк Q-Runners](https://q-runners.ai/skill/q-runners-contribute/): Агент сам оформляет скилл по правилам банка, проверяет его и отправляет на GitHub. Через пару минут он появляется на q-runners.ai.

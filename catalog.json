@@ -1,0 +1,35 @@
+{
+  "name": "Q-Runners",
+  "description": "An open bank of skills for AI agents",
+  "site": "https://q-runners.ai",
+  "repo": "https://github.com/q-runners/skills",
+  "generated": "2026-12-19T20:25:42.539Z",
+  "install": {
+    "claude_code": [
+      "/plugin marketplace add q-runners/skills",
+      "/plugin install q-runners-all@q-runners"
+    ]
+  },
+  "skills": [
+    {
+      "number": 1,
+      "name": "q-runners-contribute",
+      "title": "Добавить скилл в банк Q-Runners",
+      "summary": "Агент сам оформляет скилл по правилам банка, проверяет его и отправляет на GitHub. Через пару минут он появляется на q-runners.ai.",
+      "description": "Adds a skill, plugin or reusable prompt to the Q-Runners skill bank on GitHub (q-runners/skills) and publishes it to q-runners.ai. Use when the user says «добавь в банк Q-Runners», «залей скилл в q-runners», «положи это в банк скиллов», «add this to Q-Runners», or hands over a skill folder, a zip or a working prompt that should be shared with the team and community.",
+      "category": "hub",
+      "tags": [
+        "github",
+        "contribute",
+        "skills"
+      ],
+      "author": "Q-Runners",
+      "license": "MIT",
+      "added": "2026-12-19T20:35:22+01:00",
+      "page": "https://q-runners.ai/skill/q-runners-contribute/",
+      "download": "https://q-runners.ai/downloads/q-runners-contribute.zip",
+      "github": "https://github.com/q-runners/skills/tree/main/skills/q-runners-contribute",
+      "install": "/plugin install q-runners-contribute@q-runners"
+    }
+  ]
+}

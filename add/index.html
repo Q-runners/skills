@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Добавить скилл | Q-Runners</title>
+<meta name="description" content="Заполните форму, и файл скилла соберётся сам. Останется подтвердить его на GitHub.">
+<link rel="canonical" href="https://q-runners.ai/add/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Добавить скилл | Q-Runners">
+<meta property="og:description" content="Заполните форму, и файл скилла соберётся сам. Останется подтвердить его на GitHub.">
+<meta property="og:url" content="https://q-runners.ai/add/">
+<meta property="og:image" content="https://q-runners.ai/assets/og.png?v=52cda3cf">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2340FF">
+<link rel="icon" href="../assets/favicon.svg?v=52cda3cf" type="image/svg+xml">
+<link rel="alternate" type="application/json" href="../catalog.json" title="Q-Runners catalog">
+<link rel="stylesheet" href="../assets/fonts.css?v=52cda3cf">
+<link rel="stylesheet" href="../assets/style.css?v=52cda3cf">
+<script>try{var l=new URLSearchParams(location.search).get('lang');if(l==='en'||l==='ru')localStorage.setItem('qr-lang',l);else l=localStorage.getItem('qr-lang');if(l==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}}catch(e){}</script>
+</head>
+<body class="page-inner">
+<a class="skip" href="#main"><span class="t-ru">Перейти к содержимому</span><span class="t-en">Skip to content</span></a>
+<header class="top wrap">
+  <a class="brand" href="../">Q-Runners <span>skills</span></a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="../#catalog"><span class="t-ru">Каталог</span><span class="t-en">Catalog</span></a>
+    <a href="../add/"><span class="t-ru">Добавить скилл</span><span class="t-en">Add a skill</span></a>
+    <a class="nav-gh" href="https://github.com/q-runners/skills">GitHub</a>
+    <button type="button" class="lang" data-lang-toggle><span class="t-ru">EN</span><span class="t-en">RU</span></button>
+  </nav>
+</header>
+<main id="main">
+
+<div class="wrap">
+<header class="add-head">
+  <h1 class="title"><span class="t-ru">Номер 002 ждёт ваш скилл</span><span class="t-en">Number 002 is waiting for your skill</span></h1>
+  <p class="lede"><span class="t-ru">Заполните форму, и файл скилла соберётся сам. Потом подтвердите его на GitHub. Ничего устанавливать не нужно, только войти в свой аккаунт.</span><span class="t-en">Fill in the form and the skill file is built for you. Then confirm it on GitHub. Nothing to install, just sign in to your account.</span></p>
+</header>
+<div class="add-layout">
+  <form class="sheet" data-add novalidate>
+    
+      <div class="field">
+        <label for="f-title"><span class="t-ru">Название</span><span class="t-en">Name</span></label>
+        <p class="hint" id="h-title"><span class="t-ru">Как скилл будет называться в каталоге.</span><span class="t-en">How the skill is called in the catalog.</span></p>
+        <input id="f-title" name="title" aria-describedby="h-title e-title" type="text" maxlength="80" autocomplete="off">
+        <p class="error" id="e-title" role="alert"></p>
+      </div>
+    
+      <div class="field">
+        <label for="f-what"><span class="t-ru">Что он делает</span><span class="t-en">What it does</span></label>
+        <p class="hint" id="h-what"><span class="t-ru">Одна-две фразы для карточки.</span><span class="t-en">One or two sentences for the card.</span></p>
+        <textarea id="f-what" name="what" aria-describedby="h-what e-what" rows="2" maxlength="300"></textarea>
+        <p class="error" id="e-what" role="alert"></p>
+      </div>
+    
+      <div class="field">
+        <label for="f-when"><span class="t-ru">Когда агенту его включать</span><span class="t-en">When the agent should use it</span></label>
+        <p class="hint" id="h-when"><span class="t-ru">Ситуации и фразы, которыми об этом просят. Например: когда просят разобрать звонок, «проверь созвон».</span><span class="t-en">Situations and the phrases people use. For example: when someone asks to review a call, “check this meeting”.</span></p>
+        <textarea id="f-when" name="when" aria-describedby="h-when e-when" rows="2" maxlength="600"></textarea>
+        <p class="error" id="e-when" role="alert"></p>
+      </div>
+    
+      <div class="field">
+        <label for="f-body"><span class="t-ru">Инструкция для агента</span><span class="t-en">Instructions for the agent</span></label>
+        <p class="hint" id="h-body"><span class="t-ru">Промпт или шаги, как будто объясняете новому коллеге. Можно с примерами.</span><span class="t-en">A prompt or steps, as if you were explaining it to a new colleague. Examples help.</span></p>
+        <textarea id="f-body" name="body" aria-describedby="h-body e-body" class="tall" rows="10" spellcheck="false"></textarea>
+        <p class="error" id="e-body" role="alert"></p>
+      </div>
+    <div class="two">
+    
+      <div class="field">
+        <label for="f-category"><span class="t-ru">Категория</span><span class="t-en">Category</span></label>
+        
+        <select id="f-category" name="category" aria-describedby="e-category"><option value="marketing" data-ru="Маркетинг" data-en="Marketing">Маркетинг</option><option value="content" data-ru="Контент" data-en="Content">Контент</option><option value="seo" data-ru="SEO" data-en="SEO">SEO</option><option value="sales" data-ru="Продажи" data-en="Sales">Продажи</option><option value="design" data-ru="Дизайн" data-en="Design">Дизайн</option><option value="dev" data-ru="Разработка" data-en="Development">Разработка</option><option value="automation" data-ru="Боты и автоматизация" data-en="Bots and automation">Боты и автоматизация</option><option value="research" data-ru="Ресёрч и аналитика" data-en="Research and analytics">Ресёрч и аналитика</option><option value="ops" data-ru="Команда и операционка" data-en="Team and ops">Команда и операционка</option><option value="hub" data-ru="Про сам банк" data-en="About the hub">Про сам банк</option></select>
+        <p class="error" id="e-category" role="alert"></p>
+      </div>
+    
+      <div class="field">
+        <label for="f-author"><span class="t-ru">Автор</span><span class="t-en">Author</span></label>
+        
+        <input id="f-author" name="author" aria-describedby="e-author" type="text" maxlength="80" autocomplete="name">
+        <p class="error" id="e-author" role="alert"></p>
+      </div>
+    </div>
+    
+      <div class="field">
+        <label for="f-slug"><span class="t-ru">Имя папки</span><span class="t-en">Folder name</span></label>
+        <p class="hint" id="h-slug"><span class="t-ru">Латиница, цифры и дефисы. Заполняется само из названия, можно поправить.</span><span class="t-en">Latin letters, digits and hyphens. Filled in from the name, you can change it.</span></p>
+        <input id="f-slug" name="slug" aria-describedby="h-slug e-slug" type="text" maxlength="64" autocomplete="off" autocapitalize="off" spellcheck="false">
+        <p class="error" id="e-slug" role="alert"></p>
+      </div>
+    <div class="field agree">
+      <input type="checkbox" id="f-agree" name="agree" aria-describedby="e-agree">
+      <label for="f-agree"><span class="t-ru">Скилл мой, или автор разрешил его публиковать. Внутри нет паролей, ключей и чужих личных данных: банк открыт для всех.</span><span class="t-en">The skill is mine, or its author allowed me to publish it. It contains no passwords, keys or personal data: the bank is public.</span></label>
+      <p class="error" id="e-agree" role="alert"></p>
+    </div>
+    <button class="button" type="submit"><span class="t-ru">Отправить на GitHub</span><span class="t-en">Send to GitHub</span></button>
+    <div class="sent" data-sent hidden tabindex="-1">
+      <h2><span class="t-ru">Остался один шаг на GitHub</span><span class="t-en">One step left on GitHub</span></h2>
+      <ol>
+        <li data-prefilled><span class="t-ru">Файл скилла открылся в новой вкладке. Если попросят, войдите в аккаунт.</span><span class="t-en">The skill file opened in a new tab. Sign in if asked.</span></li>
+        <li data-paste><span class="t-ru">В новой вкладке открылся пустой файл. Вставьте в него текст: он уже скопирован.</span><span class="t-en">An empty file opened in a new tab. Paste the text into it: it is already copied.</span></li>
+        <li><span class="t-ru">Нажмите зелёную кнопку Commit changes. Если её нет, GitHub предложит Fork this repository, а затем Propose changes: соглашайтесь.</span><span class="t-en">Press the green Commit changes button. If it is not there, GitHub offers Fork this repository and then Propose changes: accept both.</span></li>
+        <li><span class="t-ru">Участникам команды больше ничего не нужно: скилл появится на сайте через пару минут. Заявки остальных мы сначала смотрим.</span><span class="t-en">Team members are done: the skill appears on the site in a couple of minutes. We review everyone else’s requests first.</span></li>
+      </ol>
+      <div class="sent-actions">
+        <a class="button" data-open target="_blank" rel="noopener"><span class="t-ru">Открыть GitHub ещё раз</span><span class="t-en">Open GitHub again</span></a>
+        <button type="button" class="button plain" data-copy-md><span class="t-ru">Скопировать текст</span><span class="t-en">Copy the text</span></button>
+        <a class="button plain" data-save download="SKILL.md"><span class="t-ru">Скачать SKILL.md</span><span class="t-en">Download SKILL.md</span></a>
+      </div>
+    </div>
+  </form>
+  <aside class="add-side" aria-label="Карточка">
+    <div class="bib" data-preview style="--c:#FF2F45;--ci:#000">
+      <span class="bib-band"><span class="bib-cat" data-p="category"><span class="t-ru">Маркетинг</span><span class="t-en">Marketing</span></span><span class="bib-event">Q-Runners</span></span>
+      <span class="bib-no"><span class="vh">№ </span>002</span>
+      <span class="bib-title" data-p="title"><span class="t-ru">Название скилла</span><span class="t-en">Skill name</span></span>
+      <span class="bib-text" data-p="what"><span class="t-ru">Здесь будет видно, что он делает.</span><span class="t-en">What it does will show up here.</span></span>
+      <span class="bib-foot" data-p="author"><span class="t-ru">Автор</span><span class="t-en">Author</span></span>
+    </div>
+    <p><span class="t-ru">Так скилл будет выглядеть в каталоге.</span><span class="t-en">This is how it will look in the catalog.</span></p>
+  </aside>
+</div>
+</div>
+<script type="application/json" id="add-data">{"repo":"q-runners/skills","branch":"main","taken":["q-runners-contribute","q-runners-all","q-runners"],"namePattern":"^[a-z0-9]+(-[a-z0-9]+)*$","secrets":[["ключ Anthropic","sk-ant-[A-Za-z0-9_-]{20,}"],["ключ OpenAI","\\bsk-(?:proj-)?[A-Za-z0-9_-]{32,}"],["токен GitHub","\\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}"],["ключ AWS","\\bAKIA[0-9A-Z]{16}\\b"],["токен Slack","\\bxox[baprs]-[A-Za-z0-9-]{10,}"],["ключ Google","\\bAIza[0-9A-Za-z_-]{35}\\b"],["токен Telegram-бота","\\b\\d{8,10}:AA[A-Za-z0-9_-]{33}\\b"],["приватный ключ","-----BEGIN (?:RSA |OPENSSH |EC |DSA )?PRIVATE KEY-----"]],"categories":{"marketing":{"ru":"Маркетинг","en":"Marketing","style":"--c:#FF2F45;--ci:#000"},"content":{"ru":"Контент","en":"Content","style":"--c:#FFC21A;--ci:#000"},"seo":{"ru":"SEO","en":"SEO","style":"--c:#16C172;--ci:#000"},"sales":{"ru":"Продажи","en":"Sales","style":"--c:#FF5BA3;--ci:#000"},"design":{"ru":"Дизайн","en":"Design","style":"--c:#B07BFF;--ci:#000"},"dev":{"ru":"Разработка","en":"Development","style":"--c:#1FD0EA;--ci:#000"},"automation":{"ru":"Боты и автоматизация","en":"Bots and automation","style":"--c:#B6EB2F;--ci:#000"},"research":{"ru":"Ресёрч и аналитика","en":"Research and analytics","style":"--c:#FFD9E8;--ci:#000"},"ops":{"ru":"Команда и операционка","en":"Team and ops","style":"--c:#8FE3C1;--ci:#000"},"hub":{"ru":"Про сам банк","en":"About the hub","style":"--c:#FF7A1A;--ci:#000"}}}</script>
+</main>
+<footer class="foot wrap">
+  <p><span class="t-ru">Q-Runners, 2026. Каждый скилл принадлежит своему автору, лицензия указана на его странице.</span><span class="t-en">Q-Runners, 2026. Every skill belongs to its author; the license is listed on its page.</span></p>
+  <p class="foot-links"><a href="https://github.com/q-runners/skills">GitHub</a><a href="../catalog.json"><span class="t-ru">Каталог для агентов</span><span class="t-en">Catalog for agents</span></a><a href="../llms.txt">llms.txt</a></p>
+</footer>
+<p class="vh" aria-live="polite" data-live></p>
+<script src="../assets/app.js?v=52cda3cf" defer></script>
+<script src="../assets/add.js?v=52cda3cf" defer></script>
+</body>
+</html>

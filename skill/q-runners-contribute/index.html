@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Добавить скилл в банк Q-Runners: скилл для AI-агента | Q-Runners</title>
+<meta name="description" content="Агент сам оформляет скилл по правилам банка, проверяет его и отправляет на GitHub. Через пару минут он появляется на q-runners.ai.">
+<link rel="canonical" href="https://q-runners.ai/skill/q-runners-contribute/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Добавить скилл в банк Q-Runners: скилл для AI-агента | Q-Runners">
+<meta property="og:description" content="Агент сам оформляет скилл по правилам банка, проверяет его и отправляет на GitHub. Через пару минут он появляется на q-runners.ai.">
+<meta property="og:url" content="https://q-runners.ai/skill/q-runners-contribute/">
+<meta property="og:image" content="https://q-runners.ai/assets/og.png?v=52cda3cf">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2340FF">
+<link rel="icon" href="../../assets/favicon.svg?v=52cda3cf" type="image/svg+xml">
+<link rel="alternate" type="application/json" href="../../catalog.json" title="Q-Runners catalog">
+<link rel="stylesheet" href="../../assets/fonts.css?v=52cda3cf">
+<link rel="stylesheet" href="../../assets/style.css?v=52cda3cf">
+<script>try{var l=new URLSearchParams(location.search).get('lang');if(l==='en'||l==='ru')localStorage.setItem('qr-lang',l);else l=localStorage.getItem('qr-lang');if(l==='en'){document.documentElement.dataset.lang='en';document.documentElement.lang='en'}}catch(e){}</script>
+</head>
+<body class="page-inner">
+<a class="skip" href="#main"><span class="t-ru">Перейти к содержимому</span><span class="t-en">Skip to content</span></a>
+<header class="top wrap">
+  <a class="brand" href="../../">Q-Runners <span>skills</span></a>
+  <nav class="nav" aria-label="Разделы">
+    <a href="../../#catalog"><span class="t-ru">Каталог</span><span class="t-en">Catalog</span></a>
+    <a href="../../add/"><span class="t-ru">Добавить скилл</span><span class="t-en">Add a skill</span></a>
+    <a class="nav-gh" href="https://github.com/q-runners/skills">GitHub</a>
+    <button type="button" class="lang" data-lang-toggle><span class="t-ru">EN</span><span class="t-en">RU</span></button>
+  </nav>
+</header>
+<main id="main">
+
+<div class="wrap">
+<nav class="crumbs"><a href="../../#catalog"><span class="t-ru">Все скиллы</span><span class="t-en">All skills</span></a></nav>
+<div class="skill-layout">
+  <aside class="skill-side">
+    <div class="bib bib-lg" style="--c:#FF7A1A;--ci:#000">
+      <span class="bib-band"><span class="bib-cat"><span class="t-ru">Про сам банк</span><span class="t-en">About the hub</span></span><span class="bib-event">Q-Runners</span></span>
+      <span class="bib-no"><span class="vh">№ </span>001</span>
+      <span class="bib-title">Добавить скилл в банк <span class="nb">Q-Runners</span></span>
+      <span class="bib-text">Агент сам оформляет скилл по правилам банка, проверяет его и отправляет на GitHub. Через пару минут он появляется на q-runners.ai.</span>
+      <span class="bib-foot">Q-Runners</span>
+    </div>
+    <section class="panel" aria-labelledby="install-title">
+      <h2 id="install-title"><span class="t-ru">Установить</span><span class="t-en">Install</span></h2>
+      <h3>Claude Code</h3>
+      <div class="cmd"><code><span>/plugin</span> <span>marketplace</span> <span>add</span> <span>q-runners/skills</span></code><button type="button" class="copy" data-copy="/plugin marketplace add q-runners/skills"><span class="copy-label"><span class="t-ru">Копировать</span><span class="t-en">Copy</span></span><span class="copy-done"><span class="t-ru">Скопировано</span><span class="t-en">Copied</span></span></button></div>
+      <div class="cmd"><code><span>/plugin</span> <span>install</span> <span>q-runners-contribute@q-runners</span></code><button type="button" class="copy" data-copy="/plugin install q-runners-contribute@q-runners"><span class="copy-label"><span class="t-ru">Копировать</span><span class="t-en">Copy</span></span><span class="copy-done"><span class="t-ru">Скопировано</span><span class="t-en">Copied</span></span></button></div>
+      <h3>claude.ai</h3>
+      <p><span class="t-ru">Скачайте архив и загрузите его в настройках claude.ai, в разделе Skills.</span><span class="t-en">Download the zip and upload it in claude.ai settings, under Skills.</span></p>
+      <p><a class="button" href="../../downloads/q-runners-contribute.zip" download><span class="t-ru">Скачать</span><span class="t-en">Download</span><span>q-runners-contribute.zip</span></a></p>
+      <h3><span class="t-ru">Вручную</span><span class="t-en">Manually</span></h3>
+      <p><span class="t-ru">Распакуйте архив в ~/.claude/skills/, чтобы скилл работал везде, или в .claude/skills/ внутри проекта.</span><span class="t-en">Unzip into ~/.claude/skills/ to use it everywhere, or into .claude/skills/ inside a project.</span></p>
+    </section>
+    <dl class="facts">
+        <dt><span class="t-ru">Автор</span><span class="t-en">Author</span></dt><dd>Q-Runners</dd>
+        <dt><span class="t-ru">Категория</span><span class="t-en">Category</span></dt><dd><span class="t-ru">Про сам банк</span><span class="t-en">About the hub</span></dd>
+        <dt><span class="t-ru">Теги</span><span class="t-en">Tags</span></dt><dd>github, contribute, skills</dd>
+        <dt><span class="t-ru">Лицензия</span><span class="t-en">License</span></dt><dd>MIT</dd>
+        <dt><span class="t-ru">В банке с</span><span class="t-en">In the bank since</span></dt><dd><span class="t-ru">19 декабря 2026</span><span class="t-en">19 December 2026</span></dd>
+    </dl>
+    <section class="files" aria-labelledby="files-title">
+      <h2 id="files-title"><span class="t-ru">Файлы</span><span class="t-en">Files</span></h2>
+      <ul>
+          <li><a href="https://github.com/q-runners/skills/blob/main/skills/q-runners-contribute/SKILL.md">SKILL.md</a></li>
+      </ul>
+      <p><a href="https://github.com/q-runners/skills/tree/main/skills/q-runners-contribute"><span class="t-ru">Открыть папку на GitHub</span><span class="t-en">Open the folder on GitHub</span></a></p>
+    </section>
+  </aside>
+  <article class="doc">
+    <div class="trigger">
+      <h2><span class="t-ru">Когда агент включает этот скилл</span><span class="t-en">When the agent uses this skill</span></h2>
+      <p>Adds a skill, plugin or reusable prompt to the Q-Runners skill bank on GitHub (q-runners/skills) and publishes it to q-runners.ai. Use when the user says «добавь в банк Q-Runners», «залей скилл в q-runners», «положи это в банк скиллов», «add this to Q-Runners», or hands over a skill folder, a zip or a working prompt that should be shared with the team and community.</p>
+    </div>
+    <div class="prose">
+<h1>Добавить скилл в банк Q-Runners</h1>
+<p>Банк живёт в репозитории <a href="https://github.com/q-runners/skills">https://github.com/q-runners/skills</a>, сайт собирается из него сам и публикуется на <a href="https://q-runners.ai">https://q-runners.ai</a>. Твоя задача: превратить то, что дал человек, в аккуратную папку <code>skills/&lt;имя&gt;/</code>, проверить её и отправить.</p>
+<h2>1. Подготовь репозиторий</h2>
+<ol>
+<li>Найди локальную копию: папку с файлом <code>hub.config.json</code>, где <code>&quot;repo&quot;: &quot;q-runners/skills&quot;</code>. Спроси человека, если не уверен.</li>
+<li>Если копии нет: <code>git clone https://github.com/q-runners/skills.git &amp;&amp; cd skills</code>.</li>
+<li>Обнови и поставь зависимости: <code>git pull --ff-only &amp;&amp; npm install</code>.</li>
+</ol>
+<h2>2. Принеси скилл</h2>
+<p>Выбери подходящий путь:</p>
+<ul>
+<li><strong>Готовая папка или zip со SKILL.md</strong>:
+<code>npm run import -- &lt;путь&gt; --category &lt;id&gt; --author &quot;&lt;автор&gt;&quot;</code></li>
+<li><strong>Скилл с нуля</strong> (человек дал промпт, инструкцию или описал процесс в чате):
+<code>npm run new -- &lt;имя&gt; --category &lt;id&gt; --author &quot;&lt;автор&gt;&quot; --title &quot;&lt;название&gt;&quot; --description &quot;&lt;описание&gt;&quot;</code>,
+затем напиши тело <code>skills/&lt;имя&gt;/SKILL.md</code>: когда использовать, шаги, пример, ограничения.</li>
+</ul>
+<p>Категории перечислены в <code>hub.config.json</code> → <code>categories</code>. Имя: латиница, цифры и дефисы, без слов «claude» и «anthropic».</p>
+<h2>3. Заполни поля честно</h2>
+<ul>
+<li><code>metadata.author</code>: кто сделал скилл. Если не знаешь, <strong>спроси</strong>. Не подставляй имя наугад.</li>
+<li><code>metadata.source</code> и <code>metadata.source_url</code>: откуда скилл, если он чужой (компания, автор, ссылка на оригинал).</li>
+<li><code>description</code>: от третьего лица, что делает скилл и когда агенту его включать; до 1024 символов, без угловых скобок. Добавь фразы, которыми люди об этом просят.</li>
+<li><code>metadata.summary</code>: одна фраза для карточки на сайте, человеческим языком.</li>
+</ul>
+<h2>4. Проверь безопасность</h2>
+<p>Банк публичный. Прежде чем отправлять, убедись:</p>
+<ul>
+<li>в файлах нет ключей, токенов, паролей, ссылок с ключом в адресе, персональных данных клиентов;</li>
+<li>скилл не платный и не чужой без разрешения автора. Если человек купил или скопировал скилл у кого-то, <strong>остановись и спроси</strong>, есть ли разрешение на публикацию;</li>
+<li>внутри нет внутренних данных компании (цифры, имена сотрудников, переписка).</li>
+</ul>
+<p>Сомневаешься в чём-то из этого: не отправляй, перечисли человеку, что нашёл.</p>
+<h2>5. Прогони проверку</h2>
+<pre><code class="language-bash">npm run check
+</code></pre>
+<p>Исправляй, пока не будет «Ошибок: 0». Посмотреть карточку можно через <code>npm run dev</code> → <a href="http://localhost:4321">http://localhost:4321</a>.</p>
+<h2>6. Отправь</h2>
+<p>Сначала попробуй напрямую, это сработает у членов организации q-runners:</p>
+<pre><code class="language-bash">git add skills/&lt;имя&gt;
+git commit -m &quot;Скилл &lt;имя&gt;: &lt;что делает, коротко&gt;&quot;
+git pull --rebase
+git push
+</code></pre>
+<p>Если <code>git push</code> отказал в доступе, отправь через форк и pull request (нужен <code>gh</code>):</p>
+<pre><code class="language-bash">gh repo fork --remote --remote-name fork
+git switch -c skill/&lt;имя&gt;
+git push -u fork skill/&lt;имя&gt;
+gh pr create --repo q-runners/skills --fill
+</code></pre>
+<p>Коммить только папку скилла. Файлы <code>.claude-plugin/marketplace.json</code> и таблицу в <code>README.md</code> пересобирает GitHub после отправки, поэтому перед <code>push</code> нужен <code>git pull --rebase</code>.</p>
+<h2>7. Отчитайся</h2>
+<p>Сообщи человеку:</p>
+<ul>
+<li>что именно добавлено и в какую категорию;</li>
+<li>ссылку на папку: <code>https://github.com/q-runners/skills/tree/main/skills/&lt;имя&gt;</code>;</li>
+<li>ссылку на страницу: <code>https://q-runners.ai/skill/&lt;имя&gt;/</code> (появится через 2–3 минуты после отправки) или ссылку на pull request;</li>
+<li>команду установки: <code>/plugin install &lt;имя&gt;@q-runners</code>.</li>
+</ul>
+
+    </div>
+  </article>
+</div>
+</div>
+</main>
+<footer class="foot wrap">
+  <p><span class="t-ru">Q-Runners, 2026. Каждый скилл принадлежит своему автору, лицензия указана на его странице.</span><span class="t-en">Q-Runners, 2026. Every skill belongs to its author; the license is listed on its page.</span></p>
+  <p class="foot-links"><a href="https://github.com/q-runners/skills">GitHub</a><a href="../../catalog.json"><span class="t-ru">Каталог для агентов</span><span class="t-en">Catalog for agents</span></a><a href="../../llms.txt">llms.txt</a></p>
+</footer>
+<p class="vh" aria-live="polite" data-live></p>
+<script src="../../assets/app.js?v=52cda3cf" defer></script>
+</body>
+</html>
